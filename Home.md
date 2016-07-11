@@ -1,0 +1,6 @@
+Located at the center of beautiful Port Alberni, Bluebird Motel is your first choice while looking for affordable accommodations during short stays, like a week or few days. Our motel offers 21 units and all of them are available with free Television, free Wifi, air-conditioning and in-room phone. And yes, the tea and coffee is free as well.
+
+The benefits of choosing to stay at the Bluebird Motel are many. We are within walking distance of all major shopping malls, businesses, restaurants and many more. Famous landmarks like Harbour Quay and the M.V Frances Barkley Cruise Ship are only 1 km away. The motel is also very close to the Ice Arena, Swimming Pool, Museum, Bus Depot and Arts District.
+
+One can also jog along to the Heritage station or take a beautiful steam train journey to the McLean Mill site. All these must be reason enough for you to book a room at the Bluebird Motel immediately.
+While staying at the Bluebird, one can make use of the free-parking service provided by the motel. To make your vacation at Port Alberni more comfortable, Bluebird Motel also keeps in hand maps, guides and other related tourist information. Last but not the least, the reception at Bluebird is open round the clock to attend to all your needs.
